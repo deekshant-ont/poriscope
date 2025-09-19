@@ -77,7 +77,7 @@ setup(
             "furo==2024.8.6",
         ],
     },
-    python_requires=">=3.12.10",
+    python_requires=">=3.12",
     classifiers=[
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
